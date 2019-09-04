@@ -15,4 +15,4 @@ Le lezioni individuali sono caratterizzate dalle seguenti proprietà:
 
 ***
 ### Argomenti Correlati
-[Ciclo di vita di una lezione individuale](ciclo-di vita-di-una-lezione-individuale)
+[Ciclo di vita di una lezione individuale](ciclo-di-vita-di-una-lezione-individuale)
