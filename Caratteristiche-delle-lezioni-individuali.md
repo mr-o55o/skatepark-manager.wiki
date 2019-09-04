@@ -1,6 +1,6 @@
 Le lezioni individuali sono caratterizzate dalle seguenti proprietà:
 * Tipo di lezione
-* Stato
+* Stato (prenotata, completata, annullata dallo staff, annullata dall'atleta)
 * Trainer
 * Atleta
 * evento associato
