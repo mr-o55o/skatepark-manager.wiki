@@ -13,7 +13,7 @@ La configurazione dell'applicazione è contenuta nei due file:
 Mappatura degli id dei ruoli predefiniti.
 ### Elemento _lesson_edition_statuses_
 Mappatura degli id dei possibili stati di una lezione individuale.
-### Elemento _activity_statuses.
+### Elemento _activity_statuses_.
 Mappatura degli id dei possibili stati di una attività.
 ### Elemento _purchased_lesson_edition_statuses_
 Mappatura degli id dei possibili stati di un pacchetto di lezioni acquistato.
