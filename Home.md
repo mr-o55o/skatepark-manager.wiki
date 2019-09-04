@@ -18,7 +18,7 @@ Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attiv
 * ### Lezioni individuali
     * [Caratteristiche delle lezioni individuali.](Caratteristiche-delle-lezioni-individuali)
     * [Ciclo di vita di una lezione individuale.](Ciclo-di-vita-di-una-lezione-individuale)
-    * Aggiunta di una lezione individuale.
+    * [Aggiunta di una lezione individuale.](Aggiunta-di-una-lezione-individuale)
     * Gestione di una lezione individuale.
 * ### Corsi
     * Caratteristiche dei corsi.
