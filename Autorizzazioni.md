@@ -1,4 +1,4 @@
-L'accesso alle diverse funzionalità è basato sul ruolo dell'utente ed è gestito attraverso il plugin [Cakephp/acl](https://github.com/cakephp/acl).
+L'accesso alle diverse funzionalità è basato sul ruolo dell'utente che utilizza l'applicazione ed è gestito attraverso il plugin [Cakephp/acl](https://github.com/cakephp/acl).
 
 ### Matrice delle autorizzazioni
 Nel seguente foglio elettronico è rappresentata la matrice delle autorizzazioni attualmente implementata in Cakephp/acl:
