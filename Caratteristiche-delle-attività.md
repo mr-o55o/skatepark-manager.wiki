@@ -8,7 +8,9 @@ Le attività sono caratterizzate dalle seguenti proprietà:
 Nella creazione e gestione delle attività valgono le seguenti regole:
 * Le attività sono create sempre in _bozza_.
 * Le attività non possono essere definite nel passato.
+* Non è possibile passare allo stato _completata_ una attività _pianificata_ nel futuro.
 * Le attività devono iniziare e terminare nella stessa giornata.
 * Non è possibile modificare l'evento associato ad una attività.
 * Gli utenti associati ad una attività devono aver dato la loro disponibilità per la giornata e non devono essere impegnati in altre attività/corsi/lezioni.
-* La lista degli utenti associati ad una attività può essere alterata se questa è in _bozza_ o _pianificata_.
+* La lista degli utenti associati ad una attività può essere alterata se l'attività è in stato _bozza_ o _pianificata_.
+* Le attività in stato _completata_ e _cancellata_ non possono essere alterate.
