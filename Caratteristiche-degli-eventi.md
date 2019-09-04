@@ -5,4 +5,4 @@ Un evento è caratterizzato dalle seguenti proprietà:
 * start_date
 * end_date
 
-Nell'implementazione attuale, gli eventi non possono abbracciare più di una giornata.
+**Nota: nell'implementazione attuale, gli eventi non possono abbracciare più di una giornata.**
