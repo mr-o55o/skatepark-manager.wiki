@@ -4,5 +4,5 @@ Il fatto che un atleta abbia o meno un'iscrizione ASI in corso di validità non 
 ***
 
 
-Argomenti Correlati
+### Argomenti Correlati
 * [Gestione dell'anagrafica atleti](gestione-dell'anagrafica-atleti)
