@@ -11,3 +11,8 @@ Le lezioni individuali sono caratterizzate dalle seguenti proprietà:
 * La data di inizio dell'evento associato non può essere inferiore a quella in cui l'evento viene creato.
 * Una volta creata una lezione individuale, l'unico attributo che è possibile modificare è il campo status.
 * Non è possibile eliminare le lezioni individuali create.
+
+
+***
+### Argomenti Correlati
+[Ciclo di vita di una lezione individuale](ciclo-di vita-di-una-lezione-individuale)
