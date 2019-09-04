@@ -8,7 +8,7 @@ La configurazione dell'applicazione è contenuta nei due file:
 * **[app-directory]/config/app.php** - contiene gli elementi di configurazione propri di Cakephp (DB string, smtp server, locale, etc.), si rimanda alla documentazione di cakephp per approfondimenti ([Cakephp 3.0 Configuration](https://book.cakephp.org/3.0/en/development/configuration.html)).
 * **[app-directory]/config/custom.php** - contiene gli elementi di configurazione specifici per l'applicazione ([custom.php su master](https://github.com/mr-o55o/skatepark-manager/blob/master/config/custom.php)).
 
-## Elementi di configurazione custom
+## Principali elementi di configurazione custom
 ### Elemento _roles_
 Mappatura degli id dei ruoli predefiniti.
 ### Elemento _lesson_edition_statuses_
