@@ -5,32 +5,33 @@
 Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attività di uno skatepark.
 
 * ## Specifiche Tecniche
-    * [Requisiti di sistema](Requisiti-di-sistema)
-    * Installazione e configurazione
+    * [Requisiti di sistema.](Requisiti-di-sistema)
+    * Installazione e configurazione.
 * ## Utenti e ruoli
-    * [Caratteristiche degli utenti](Caratteristiche-degli-utenti)
-    * [Ruoli](ruoli)
-    * [Autorizzazioni (Cakephp/ACL)](autorizzazioni)
+    * [Caratteristiche degli utenti.](Caratteristiche-degli-utenti)
+    * [Ruoli.](ruoli)
+    * [Autorizzazioni (Cakephp/ACL).](autorizzazioni)
 * ## Eventi
-    * [Caratteristiche degli eventi](Caratteristiche-degli-eventi)
-    * [Ciclo di vita di un evento](Ciclo-di-vita-di-un-evento)
+    * [Caratteristiche degli eventi.](Caratteristiche-degli-eventi)
+    * [Ciclo di vita di un evento.](Ciclo-di-vita-di-un-evento)
 * ## Lezioni individuali
-    * Caratteristiche delle lezioni individuali
-    * [Ciclo di vita di una lezione individuale](Ciclo-di-vita-di-una-lezione-individuale)
-    * Aggiunta di una lezione individuale
-    * Gestione di una lezione individuale
+    * Caratteristiche delle lezioni individuali.
+    * [Ciclo di vita di una lezione individuale.](Ciclo-di-vita-di-una-lezione-individuale)
+    * Aggiunta di una lezione individuale.
+    * Gestione di una lezione individuale.
 * ## Corsi
-    * Caratteristiche dei corsi
-    * Ciclo di vita di un corso
-    * Aggiunta di un corso
-    * Gestione di un corso
+    * Caratteristiche dei corsi.
+    * Ciclo di vita di un corso.
+    * Aggiunta di un corso.
+    * Gestione di un corso.
 * ## Attività
-    * Caratteristiche di una attività
-    * Ciclo di vita di una attività
-    * Aggiunta di una attività
-    * Gestione di una attività
+    * Caratteristiche di una attività.
+    * Ciclo di vita di una attività.
+    * Aggiunta di una attività.
+    * Gestione di una attività.
 * ## Atleti
-    * Caratteristiche di un atleta
-    * Gestione dell'anagrafica atleti
-    * Gestione dell'iscrizione ASI
+    * Caratteristiche di un atleta.
+    * Gestione dell'anagrafica atleti.
+    * Gestione dell'iscrizione ASI.
     * Gestione delle persone responsabili per gli atleti minori di 18 anni.
+    * Funzioni di import ed export delle anagrafiche degli atleti.
