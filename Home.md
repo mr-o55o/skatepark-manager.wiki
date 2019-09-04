@@ -1,8 +1,9 @@
 # Skatepark Manager Wiki
 
-* Cos'è Skatepark Manager
-* Installazione e Configurazione
-* ## Utenti e Ruoli
+* ## Documentazione tecnica
+    * Modello logico dei dati
+    * Installazione e configurazione
+* ## Utenti e ruoli
     * Ruoli
     * Autorizzazioni (ACL)
 * ## Lezioni individuali
