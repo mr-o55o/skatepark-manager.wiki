@@ -15,7 +15,7 @@ Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attiv
     * [Caratteristiche degli eventi](Caratteristiche-degli-eventi)
     * [Ciclo di vita di un evento](Ciclo-di-vita-di-un-evento)
 * ## Lezioni individuali
-    * Caratteristiche delle lezione individuali
+    * Caratteristiche delle lezioni individuali
     * [Ciclo di vita di una lezione individuale](Ciclo-di-vita-di-una-lezione-individuale)
     * Aggiunta di una lezione individuale
     * Gestione di una lezione individuale
