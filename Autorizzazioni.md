@@ -5,8 +5,10 @@ Senza voler approfondire troppo la questione, si considerano i seguenti elementi
 * ACO - Access Control Object - sono gli elementi a cui si intende accedere (le varie funzioni dell'applicazione) organizzati in una gerarchia
 * ARO - Access Request Object - sono gli elementi che intendono accedere (Gli utenti dell'applicazione) organizzati in una gerarchia.
 
-Accoppiando tra loro ACO e ARO si stabilisce chi può accedere a cosa.
-
+Creando coppie di ARO e ACO, si stabilisce chi può accedere a cosa.
+Ci si riferisce ad ARO e ACO attraverso i loro alias che sfruttano la dot notation, quindi, ad esempio:
+* la ARO con alias Roles.1 rappresenta l'entità con id 1 nel modello Roles.
+* la aco con alias controllers.Users.index rappresenta la action index del controller Users
 
 ### Principali comandi
 Aggiornamento delle risorse:
