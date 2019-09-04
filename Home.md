@@ -1,34 +1,34 @@
 # Skatepark Manager
 Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attività di uno skatepark.
-
-* ## Specifiche Tecniche
+## indice dei contenuti
+* ### Specifiche Tecniche
     * [Requisiti di sistema.](Requisiti-di-sistema)
     * Installazione e configurazione.
-* ## Utenti e ruoli
+* ### Utenti e ruoli
     * [Caratteristiche degli utenti.](Caratteristiche-degli-utenti)
     * [Ruoli predefiniti.](ruoli)
     * [Autorizzazioni (Cakephp/ACL).](autorizzazioni)
     * [Disponibilità](Disponibilità).
-* ## Eventi
+* ### Eventi
     * [Caratteristiche degli eventi.](Caratteristiche-degli-eventi)
     * [Ciclo di vita di un evento.](Ciclo-di-vita-di-un-evento)
-* ## Lezioni individuali
+* ### Lezioni individuali
     * [Caratteristiche delle lezioni individuali.](Caratteristiche-delle-lezioni-individuali)
     * [Ciclo di vita di una lezione individuale.](Ciclo-di-vita-di-una-lezione-individuale)
     * Aggiunta di una lezione individuale.
     * Gestione di una lezione individuale.
-* ## Corsi
+* ### Corsi
     * Caratteristiche dei corsi.
     * Ciclo di vita di un corso.
     * Aggiunta di un corso.
     * Gestione di un corso.
-* ## Attività
+* ### Attività
     * [Caratteristiche delle attività](Caratteristiche-delle-attività)
     * Ciclo di vita di una attività.
     * Aggiunta di una attività.
     * Gestione di una attività.
     * Eliminazione di una attività.
-* ## Atleti
+* ### Atleti
     * Caratteristiche di un atleta.
     * Gestione dell'anagrafica atleti.
     * Gestione dell'iscrizione ASI.
