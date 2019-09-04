@@ -5,3 +5,5 @@ Skatepark Manager, prevede i seguenti ruoli:
 * **Staff**: ha accesso alle funzionalità di visualizzazione e gestione per lezioni individuali, corsi, attività.
 * **Trainer**: ha accesso alle funzionalità di visualizzazione per lezioni individuali, corsi e attività, inoltre può definire la propria disponibilità.
 * **Member**: al momento non utilizzato.
+
+**Nota: non è possibile creare nuovi ruoli senza intervenire anche sull'applicazione.**
