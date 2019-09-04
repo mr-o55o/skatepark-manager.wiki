@@ -8,15 +8,16 @@ Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attiv
     * Modello logico dei dati
     * Installazione e configurazione
 * ## Utenti e ruoli
+    * [Caratteristiche degli utenti](caratteristiche_degli_utenti)
     * [Ruoli](ruoli)
     * [Autorizzazioni (Cakephp/ACL)](autorizzazioni)
 * ## Lezioni individuali
-    * Caratteristiche di una lezione individuale
+    * Caratteristiche delle lezione individuali
     * Ciclo di vita di una lezione individuale
     * Aggiunta di una lezione individuale
     * Gestione di una lezione individuale
 * ## Corsi
-    * Caratteristiche di un corso
+    * Caratteristiche dei corsi
     * Ciclo di vita di un corso
     * Aggiunta di un corso
     * Gestione di una lezione individuale
