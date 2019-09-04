@@ -7,7 +7,7 @@ Le lezioni individuali sono caratterizzate dalle seguenti proprietà:
 
 ### Regole di business per le lezioni individuali
 * Una lezione individuale nasce in stato _prenotata_, ha sempre un trainer, un atleta ed un evento associato.
-* Il trainer e l'atleta non possono essere associati ad altre lezioni o attività che cadono nell'intervallo di tempo indicato dall'evento associato.
+* Nel momento in cui una attività viene creata, l'istruttore e l'atleta a questa associati non possono essere impegnati in altre lezioni, corsi o attività che cadono nello stesso lasso di tempo, inoltre l'istruttore deve aver dato la propria disponibilità per il giorno.
 * La data di inizio dell'evento associato non può essere inferiore a quella in cui l'evento viene creato.
 * Una volta creata una lezione individuale, l'unico attributo che è possibile modificare è il campo status.
 * Non è possibile eliminare le lezioni individuali create.
