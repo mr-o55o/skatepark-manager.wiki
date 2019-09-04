@@ -23,7 +23,7 @@ Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attiv
     * Caratteristiche dei corsi
     * Ciclo di vita di un corso
     * Aggiunta di un corso
-    * Gestione di una lezione individuale
+    * Gestione di un corso
 * ## Attività
     * Caratteristiche di una attività
     * Ciclo di vita di una attività
