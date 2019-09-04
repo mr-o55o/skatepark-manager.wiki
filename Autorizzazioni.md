@@ -4,6 +4,7 @@ L'accesso alle diverse funzionalità è basato sul ruolo dell'utente che utilizz
 Senza voler approfondire troppo la questione, si considerano i seguenti elementi:
 * ACO - Access Control Object - sono gli elementi a cui si intende accedere (le varie funzioni dell'applicazione) organizzati in una gerarchia
 * ARO - Access Request Object - sono gli elementi che intendono accedere (Gli utenti dell'applicazione) organizzati in una gerarchia.
+
 Accoppiando tra loro ACO e ARO si stabilisce chi può accedere a cosa.
 
 
