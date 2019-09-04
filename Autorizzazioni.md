@@ -32,3 +32,8 @@ Negazione dell'autorizzazione su un ACO per un ARO
 Nel seguente foglio elettronico è rappresentata la matrice delle autorizzazioni attualmente implementata in Cakephp/acl:
 
 ### [Skatepark Manager Authorization Matrix v1.0](https://docs.google.com/spreadsheets/d/1LL4UPYn4PRhOFRtj2wR79fH_uDx-QOtv7rIf31vFMoE/edit?usp=sharing)
+
+
+***
+###Argomenti Correlati
+[Ruoli](ruoli)
