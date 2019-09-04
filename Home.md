@@ -33,3 +33,4 @@ Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attiv
     * Caratteristiche di un atleta
     * Gestione dell'anagrafica atleti
     * Gestione dell'iscrizione ASI
+    * Gestione delle persone responsabili per gli atleti minori di 18 anni.
