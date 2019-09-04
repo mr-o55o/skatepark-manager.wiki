@@ -8,3 +8,8 @@ Gli utenti che operano nell'applicazione sono caratterizzati dalle seguenti prop
 * email
 * fiscal_code
 * active (stabilisce se l'utente è ancora attivo)
+
+
+***
+Argomenti correlati
+[Autorizzazioni](autorizzazioni)
