@@ -8,7 +8,7 @@ Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attiv
     * Modello logico dei dati
     * Installazione e configurazione
 * ## Utenti e ruoli
-    * [Caratteristiche degli utenti](caratteristiche_degli_utenti)
+    * [Caratteristiche degli utenti](caratteristiche degli utenti)
     * [Ruoli](ruoli)
     * [Autorizzazioni (Cakephp/ACL)](autorizzazioni)
 * ## Lezioni individuali
