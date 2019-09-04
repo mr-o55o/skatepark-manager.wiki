@@ -7,3 +7,7 @@ Skatepark Manager, prevede i seguenti ruoli:
 * **Member**: al momento non utilizzato.
 
 **Nota: non è possibile creare nuovi ruoli senza intervenire anche sull'applicazione.**
+
+***
+### Argomenti Correlati
+* Autorizzazioni(autorizzazioni)
