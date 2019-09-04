@@ -2,13 +2,21 @@
 
 * Cos'è Skatepark Manager
 * Installazione e Configurazione
-* Eventi
-* Gestione Lezioni individuali
+* ## Staff e Ruoli
+    * Ruoli predefiniti
+* Lezioni individuali
     * Caratteristiche di una lezione individuale
     * Ciclo di vita di una lezione individuale
     * Aggiunta di una lezione individuale
     * Gestione di una lezione individuale
-* Gestione Corsi
-* Gestione Attività
-* Gestione Atleti
-* Gestione Staff
+* ## Corsi
+    * Caratteristiche di un corso
+    * Ciclo di vita di un corso
+    * Aggiunta di un corso
+    * Gestione di una lezione individuale
+* ## Attività
+    * Caratteristiche di una attività
+    * Ciclo di vita di una attività
+    * Aggiunta di una attività
+    * Gestione di una attività
+* ## Atleti
