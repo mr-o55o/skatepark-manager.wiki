@@ -1,10 +1,27 @@
 L'accesso alle diverse funzionalità è basato sul ruolo dell'utente che utilizza l'applicazione ed è gestito attraverso il plugin [Cakephp/acl](https://github.com/cakephp/acl).
 
+### Principi di funzionamento
+Senza voler approfondire troppo la questione, si considerano i seguenti elementi:
+* ACO - Access Control Object - sono gli elementi a cui si intende accedere (le varie funzioni dell'applicazione) organizzati in una gerarchia
+* ARO - Access Request Object - sono gli elementi che intendono accedere (Gli utenti dell'applicazione) organizzati in una gerarchia.
+Accoppiando tra loro ACO e ARO si stabilisce chi può accedere a cosa.
+
+
 ### Principali comandi
 Aggiornamento delle risorse:
 `bin/cake acl_extras aco_sync`
 
+Visualizzazione degli ACO:
+`bin/cake acl view aco`
 
+Visualizzazione degli ARO:
+`bin/cake acl view aro`
+
+Attribuzione dell'autorizzazione su un ACO per un ARO
+`bin/cake acl grant [ARO_ALIAS] [ACO_ALIAS]`
+
+Negazione dell'autorizzazione su un ACO per un ARO
+`bin/cake acl deny [ARO_ALIAS] [ACO_ALIAS]`
 
 ### Matrice delle autorizzazioni
 Nel seguente foglio elettronico è rappresentata la matrice delle autorizzazioni attualmente implementata in Cakephp/acl:
