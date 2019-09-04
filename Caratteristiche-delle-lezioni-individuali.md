@@ -5,7 +5,7 @@ Le lezioni individuali sono caratterizzate dalle seguenti proprietà:
 * Atleta
 * evento associato
 
-### Regole di dominio per le lezioni individuali
+### Regole di business per le lezioni individuali
 * **Creazione di una lezione individuale**
     * Una lezione individuale ha sempre un trainer, un atleta ed un evento associato.
     * Il trainer e l'atleta non possono essere associati ad altre lezioni o attività che cadono nell'intervallo di tempo indicato dall'evento associato.
