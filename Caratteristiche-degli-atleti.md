@@ -6,3 +6,6 @@ L'atleta è caratterizzato dalle seguenti proprietà:
 * asi_subscription_number
 * notes
 * responsible_person
+
+## Regole di business per gli atleti
+* Gli atleti minori di 18 anni devono avere un responsabile.
