@@ -14,3 +14,4 @@ Nella creazione e gestione delle attività valgono le seguenti regole:
 * Gli utenti associati ad una attività devono aver dato la loro disponibilità per la giornata in cui l'attività si svolge e non devono essere impegnati in altre attività, corsi o lezioni individuali.
 * La lista degli utenti associati ad una attività può essere alterata se l'attività è in stato _bozza_ o _pianificata_.
 * Le attività in stato _completata_ e _cancellata_ non possono essere alterate.
+* Le attività in stato di _bozza_ possono essere eliminate.
