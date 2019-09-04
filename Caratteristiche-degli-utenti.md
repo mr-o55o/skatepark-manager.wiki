@@ -13,3 +13,4 @@ Gli utenti che operano nell'applicazione sono caratterizzati dalle seguenti prop
 ***
 ### Argomenti correlati
 * [Autorizzazioni](autorizzazioni)
+* [Ruoli](ruoli)
