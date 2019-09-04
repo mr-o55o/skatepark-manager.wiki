@@ -2,7 +2,8 @@
 
 ***
 
-Una applicazione CakePHP 3.x per la gestione delle attività di uno skatepark.
+Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attività di uno skatepark.
+
 * ## Documentazione tecnica
     * Modello logico dei dati
     * Installazione e configurazione
