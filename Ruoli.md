@@ -10,4 +10,4 @@ Skatepark Manager, prevede i seguenti ruoli:
 
 ***
 ### Argomenti Correlati
-* Autorizzazioni(autorizzazioni)
+* [Autorizzazioni](autorizzazioni)
