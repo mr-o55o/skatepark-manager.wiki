@@ -30,6 +30,7 @@ Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attiv
     * Ciclo di vita di una attività.
     * Aggiunta di una attività.
     * Gestione di una attività.
+    * Eliminazione di una attività.
 * ## Atleti
     * Caratteristiche di un atleta.
     * Gestione dell'anagrafica atleti.
