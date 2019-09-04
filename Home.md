@@ -13,7 +13,7 @@ Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attiv
     * [Autorizzazioni (Cakephp/ACL)](autorizzazioni)
 * ## Eventi
     * [Caratteristiche degli eventi](Caratteristiche-degli-eventi)
-    * [Ciclo di vita di un evento](Ciclo-di-vita-di-un.evento)
+    * [Ciclo di vita di un evento](Ciclo-di-vita-di-un-evento)
 * ## Lezioni individuali
     * Caratteristiche delle lezione individuali
     * [Ciclo di vita di una lezione individuale](Ciclo-di-vita-di-una-lezione-individuale)
