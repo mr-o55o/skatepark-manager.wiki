@@ -1,7 +1,4 @@
 # Skatepark Manager
-
-***
-
 Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attività di uno skatepark.
 
 * ## Specifiche Tecniche
