@@ -8,7 +8,7 @@ Senza voler approfondire troppo la questione, si considerano i seguenti elementi
 Creando coppie di ARO e ACO, si stabilisce chi può accedere a cosa.
 Ci si riferisce ad ARO e ACO attraverso i loro alias che sfruttano la dot notation, quindi, ad esempio:
 * la ARO con alias Roles.1 rappresenta l'entità con id 1 nel modello Roles.
-* la aco con alias controllers.Users.index rappresenta la action index del controller Users
+* la ACO con alias controllers.Users.index rappresenta la action index del controller Users
 
 ### Principali comandi
 Aggiornamento delle risorse:
