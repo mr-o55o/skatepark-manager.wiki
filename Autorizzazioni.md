@@ -1,9 +1,11 @@
 L'accesso alle diverse funzionalità è basato sul ruolo dell'utente che utilizza l'applicazione ed è gestito attraverso il plugin [Cakephp/acl](https://github.com/cakephp/acl).
 
-### Principi di funzionamento
+### Principi di funzionamento del plugin
 Senza voler approfondire troppo la questione, si considerano i seguenti elementi:
 * ACO - Access Control Object - sono gli elementi a cui si intende accedere (le varie funzioni dell'applicazione) organizzati in una gerarchia
 * ARO - Access Request Object - sono gli elementi che intendono accedere (Gli utenti dell'applicazione) organizzati in una gerarchia.
+
+Il plugin dispone di comandi per gestire ACO e ARO e per creare relazioni fra loro.
 
 Creando coppie di ARO e ACO, si stabilisce chi può accedere a cosa.
 Ci si riferisce ad ARO e ACO attraverso i loro alias che sfruttano la dot notation, quindi, ad esempio:
