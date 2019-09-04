@@ -2,4 +2,4 @@ Le attività vengono sempre create in stato _Bozza_, il loro stato viene poi mod
 * Completamento
 * Annullamento/Cancellazione
 
-**Nota: Le attività in bozza possono essere eliminate**
+**Nota: la cancellazione fisica di una attività è possibile se questa è in stato _Bozza_**
