@@ -4,8 +4,8 @@
 
 Un'applicazione web basata sul framework CakePHP 3.x per la gestione delle attività di uno skatepark.
 
-* ## Documentazione tecnica
-    * Modello logico dei dati
+* ## Specifiche Tecniche
+    * Requisiti di sistema
     * Installazione e configurazione
 * ## Utenti e ruoli
     * [Caratteristiche degli utenti](Caratteristiche-degli-utenti)
