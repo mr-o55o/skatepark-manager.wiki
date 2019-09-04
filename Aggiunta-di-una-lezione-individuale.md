@@ -7,5 +7,5 @@ Il processo di aggiunta di una nuova lezione individuale si articola nelle segue
 ***
 ### Argomenti Correlati
 * [Caratteristiche degli utenti](caratteristiche-degli-utenti)
-* [dsponibilità](disponibilità)
+* [Disponibilità](disponibilità)
 * [Caratteristiche degli atleti](caratteristiche-degli-atleti)
