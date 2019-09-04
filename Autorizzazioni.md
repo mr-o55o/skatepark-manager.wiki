@@ -36,4 +36,5 @@ Nel seguente foglio elettronico è rappresentata la matrice delle autorizzazioni
 
 ***
 ### Argomenti Correlati
+* [Caratteristiche degli utenti](caratteristiche-degli-utenti)
 * [Ruoli](ruoli)
