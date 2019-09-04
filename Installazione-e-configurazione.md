@@ -1,9 +1,9 @@
-# Installazione
-To-do
+### Installazione
+To-do (ma no il wiki, proprio la procedura di installazione è to-do!)
 
 ***
 
-# Configurazione
+### Configurazione
 La configurazione dell'applicazione è contenuta nei due file:
 * **[app-directory]/config/app.php** - contiene gli elementi di configurazione propri di Cakephp (DB string, smtp server, locale, etc.), si rimanda alla documentazione di cakephp per approfondimenti ([Cakephp 3.0 Configuration](https://book.cakephp.org/3.0/en/development/configuration.html)).
 * **[app-directory]/config/custom.php** - contiene gli elementi di configurazione specifici per l'applicazione ([custom.php su master](https://github.com/mr-o55o/skatepark-manager/blob/master/config/custom.php)).
