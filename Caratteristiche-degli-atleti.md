@@ -2,6 +2,11 @@ L'atleta è caratterizzato dalle seguenti proprietà:
 * name
 * surname
 * birthdate
+* birthplace_city
+* birthplace_province
+* birthplace_state
+* fiscal_code
+* email
 * asi_subscription_date
 * asi_subscription_number
 * notes
