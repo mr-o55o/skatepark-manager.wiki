@@ -1,6 +1,8 @@
-Al momento, data la semplicità dell'anagrafica, non c'è molto da dire, ma bisogna necessariamente ampliarla per uniformarla a quella ASI per quanto possibile.
-***
+Le funzioni previste per la gestione degli atleti sono le seguenti:
+* Modifica dei dati anagrafici.
+* Gestione delle Note (appunti su un atleta).
 
+***
 
 ### Argomenti Correlati
 * [Gestione dell'iscrizione ASI](gestione-dell'iscrizione-asi)
