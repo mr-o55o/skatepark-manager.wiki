@@ -1,2 +1,2 @@
-[Home](home)
-[Manuale Utente](manuale-utente)
+* [Home](home)
+* [Manuale Utente](manuale-utente)
