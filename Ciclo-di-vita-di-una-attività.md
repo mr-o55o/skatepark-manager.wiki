@@ -9,5 +9,5 @@ Le attività vengono sempre create in stato _Bozza_, il loro stato può essere m
 
 ***
 
-Argomenti Correlati:
-### [Caratteristiche delle attività](caratteristiche-delle-attività)
+### Argomenti Correlati
+[Caratteristiche delle attività](caratteristiche-delle-attività)
