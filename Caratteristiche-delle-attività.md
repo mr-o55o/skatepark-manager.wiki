@@ -15,3 +15,8 @@ Nella creazione e gestione delle attività valgono le seguenti regole:
 * La lista degli utenti associati ad una attività può essere alterata se l'attività è in stato _bozza_ o _pianificata_.
 * Le attività in stato _completata_ e _cancellata_ non possono essere alterate.
 * Le attività in stato di _bozza_ possono essere eliminate.
+
+
+***
+### Argomenti Correlati
+* [Ciclo di vita di una attività]( ciclo-di-vita-di-una-attività)
