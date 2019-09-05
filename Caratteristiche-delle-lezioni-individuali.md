@@ -4,7 +4,7 @@ Le lezioni individuali sono caratterizzate dalle seguenti proprietà:
 * Utente (scelto tra coloro che hanno il ruolo 'Trainer')
 * Atleta
 * evento associato
-
+![Modello logico delle lezioni individuali](https://drive.google.com/open?id=1jYTZZSAodj5pjB3rR_pllO3nySUpvpAT)
 ### Regole di business per le lezioni individuali
 * Una lezione individuale nasce in stato _prenotata_, ha sempre un trainer, un atleta ed un evento associato.
 * Nel momento in cui una attività viene creata, l'istruttore e l'atleta a questa associati non possono essere impegnati in altre lezioni, corsi o attività che cadono nello stesso lasso di tempo, inoltre l'istruttore deve aver dato la propria disponibilità per il giorno.
