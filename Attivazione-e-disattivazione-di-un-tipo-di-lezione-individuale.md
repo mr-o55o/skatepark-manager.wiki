@@ -1,0 +1,1 @@
+I tipi di lezione non utilizzati in edizioni in stato _prenotata_, possono essere disattivati.
