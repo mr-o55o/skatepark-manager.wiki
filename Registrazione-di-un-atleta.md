@@ -1,1 +1,1 @@
-To-do
+Per poter registrare un atleta under 18, occorre prima registrare il suo responsabile.
