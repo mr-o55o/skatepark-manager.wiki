@@ -15,3 +15,6 @@ L'atleta è caratterizzato dalle seguenti proprietà:
 ## Regole di business per gli atleti
 * Gli atleti minori di 18 anni devono avere un responsabile.
 * Gli atleti non possono essere eliminati.
+
+### Argomenti Correlati
+* [Gestione dell'iscrizione ASI](gestione-dell'iscrizione-asi)
