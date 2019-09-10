@@ -6,4 +6,5 @@ Le funzioni previste per la gestione degli atleti sono le seguenti:
 ***
 
 ### Argomenti Correlati
+* [Caratteristiche degli atleti](Caratteristiche-degli-atleti)
 * [Gestione dell'iscrizione ASI](gestione-dell'iscrizione-asi)
