@@ -16,7 +16,7 @@ Skatepark Manager è un'applicazione web basata sul framework CakePHP 3.x per su
     * [Caratteristiche degli atleti.](Caratteristiche-degli-atleti)
     * [Gestione dell'anagrafica atleti.](Gestione-dell'anagrafica-atleti)
     * [Gestione dell'iscrizione ASI.](Gestione-dell'iscrizione-asi)
-    * Gestione delle persone responsabili per gli atleti minori di 18 anni.
+    * Gestione delle persone responsabili.
 * ### Eventi
     * [Caratteristiche degli eventi.](Caratteristiche-degli-eventi)
     * [Ciclo di vita di un evento.](Ciclo-di-vita-di-un-evento)
