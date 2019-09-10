@@ -1,1 +1,2 @@
-I tipi di lezione non utilizzati in edizioni in stato _prenotata_, possono essere disattivati.
+E' possibile controllare quali tipi di lezione individuale possono essere utilizzati per creare nuove edizioni di lezioni.
+I tipi di lezione non utilizzati in edizioni che si trovano nello stato _prenotata_, possono essere disattivati.
