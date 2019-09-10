@@ -17,5 +17,6 @@ L'atleta è caratterizzato dalle seguenti proprietà:
 * Gli atleti non possono essere eliminati.
 
 ### Argomenti Correlati
+* [Registrazione di un atleta](Registrazione-di-un-atleta)
 * [Gestione degli atleti](gestione-degli-atleti)
 * [Gestione dell'iscrizione ASI](gestione-dell'iscrizione-asi)
