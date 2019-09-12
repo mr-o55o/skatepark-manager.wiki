@@ -3,3 +3,8 @@ La disponibilità per ciascun utente viene indicata su base giornaliera, chiunqu
 
 ### Regole di business per le disponibilità
 * E' possibile indicare la disponibilità giornaliera solo a partire dal giorno corrente in avanti.
+
+
+***
+### Argomenti Correlati
+* [Caratteristiche degli utenti](Caratteristiche-degli-utenti)
