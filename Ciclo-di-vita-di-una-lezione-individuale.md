@@ -11,6 +11,7 @@ Le funzioni di gestione delle lezioni individuali possono modificare lo stato co
 
 
 ![Workflow nuova lezione individuale](https://drive.google.com/uc?export=view&id=11P7ytLFRaMaxK5D9YjOn1cGjhzK_Zo7p)
+![Workflow gestione lezione individuale](https://drive.google.com/uc?export=view&id=1zuoIS7rHY5jY6DobP1bdOdY3rjQxUsQB)
 
 ***
 ### Argomenti Correlati
