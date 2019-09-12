@@ -6,6 +6,7 @@ Il processo di aggiunta di una nuova lezione individuale si articola nelle segue
 
 ***
 ### Argomenti Correlati
+* [Ciclo di vita di una lezione individuale](Ciclo-di-vita-di-una-lezione-individuale)
 * [Caratteristiche degli utenti](caratteristiche-degli-utenti)
 * [Disponibilità](disponibilità)
 * [Caratteristiche degli atleti](caratteristiche-degli-atleti)
