@@ -15,3 +15,4 @@ Ovviamente sul campo codice fiscale viene al momento effettuato solo un controll
 ### Argomenti correlati
 * [Autorizzazioni](autorizzazioni)
 * [Ruoli](ruoli)
+* [Disponibilità](disponibilità)
