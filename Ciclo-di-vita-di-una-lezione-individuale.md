@@ -15,4 +15,4 @@ Le funzioni di gestione delle lezioni individuali possono modificare lo stato co
 
 ***
 ### Argomenti Correlati
-[Ciclo caratteristiche delle lezioni individuali](caratteristiche-delle-lezioni-individuali)
+[Caratteristiche delle lezioni individuali](caratteristiche-delle-lezioni-individuali)
