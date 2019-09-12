@@ -1,3 +1,3 @@
-* [Home](home)
-* [Rilasci](rilasci)
-* [Manuale Utente](manuale-utente)
+* **[Home](home)**
+* **[Rilasci](rilasci)**
+* **[Manuale Utente](manuale-utente)**
