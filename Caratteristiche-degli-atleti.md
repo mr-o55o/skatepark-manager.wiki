@@ -21,4 +21,4 @@ L'atleta è caratterizzato dalle seguenti proprietà:
 ### Argomenti Correlati
 * [Registrazione di un atleta](Registrazione-di-un-atleta)
 * [Gestione degli atleti](gestione-degli-atleti)
-* [Gestione dell'iscrizione ASI](gestione-dell'iscrizione-asi)
+* [Gestione delle iscrizioni ASI e FISR](gestione-delle-iscrizioni-asi-e-fisr)
