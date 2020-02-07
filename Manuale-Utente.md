@@ -1,5 +1,5 @@
 ## Indice dei contenuti
-* [Gestione Utenti]('Manuale-Utente:-Gestione-Utenti')
+* [Gestione Utenti](Manuale-Utente:-Gestione-Utenti)
 * [Gestione Atleti](Manuale-Utente:-Gestione-Atleti)
 * [Gestione Attività](Manuale-Utente:-Gestione-Attività)
 * [Gestione Lezioni](Manuale-Utente:-Gestione-Lezioni)
