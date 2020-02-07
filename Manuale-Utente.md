@@ -1,4 +1,3 @@
-# Manuale utente
 ## Indice dei contenuti
 * Gestione Utenti
 * Gestione Atleti
