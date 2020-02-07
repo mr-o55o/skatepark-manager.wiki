@@ -9,6 +9,8 @@ L'atleta è caratterizzato dalle seguenti proprietà:
 * email
 * asi_subscription_date
 * asi_subscription_number
+* fisr_subscription_date
+* fisr_subscription_number
 * notes
 * responsible_person
 
