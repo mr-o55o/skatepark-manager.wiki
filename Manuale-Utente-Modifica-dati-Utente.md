@@ -1,0 +1,1 @@
+Consente l'aggiornamento dei dati anagrafici (per i quali è permessa la modifica) e del ruolo dell'utente.
