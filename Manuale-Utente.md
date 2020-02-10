@@ -40,5 +40,7 @@
     * ##### Gestione Istruttori delle Sessioni dei Corsi
       * [Inserimento Istruttore della Sessione del Corso](Manuale-Utente-Inserimento-Istruttore-Sessione-Corso)
       * [Eliminazione Istruttore della Sessione del Corso](Manuale-Utente-Eliminazione-Istruttore-Sessione-Corso)
+    * ##### Gestione dei Registri delle Sessioni dei Corsi
+      * [Creazione del Registro Sessione di un Corso](Manuale-Utente-Creazione-Registro-Sessione-Corso)
 * ### Calendari Eventi
 * ### Amministrazione
