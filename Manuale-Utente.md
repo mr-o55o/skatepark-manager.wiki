@@ -52,8 +52,8 @@
     * [Completamento Sessione di un Corso](Manuale-Utente-Completamento-Sessione-Corso)
     * [Annullamento Sessione di un Corso](Manuale-Utente-Annullamento-Sessione-Corso)
     * ##### Gestione Istruttori delle Sessioni dei Corsi
-      * [Inserimento Istruttore della Sessione del Corso](Manuale-Utente-Inserimento-Istruttore-Sessione-Corso)
-      * [Eliminazione Istruttore della Sessione del Corso](Manuale-Utente-Eliminazione-Istruttore-Sessione-Corso)
+      * [Associazione di un Istruttore alla Sessione di un Corso](Manuale-Utente-Associazione-Istruttore-Sessione-Corso)
+      * [Disassociazione di un Istruttore dalla Sessione di un Corso](Manuale-Utente-Disassociazione-Istruttore-Sessione-Corso)
     * ##### Gestione dei Registri delle Sessioni dei Corsi
       * [Creazione del Registro Sessione di un Corso](Manuale-Utente-Creazione-Registro-Sessione-Corso)
       * [Aggiornamento del Registro Sessione di un Corso](Manuale-Utente-Aggiornamento-Registro-Sessione-Corso)
