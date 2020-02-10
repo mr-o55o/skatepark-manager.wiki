@@ -17,6 +17,7 @@
 * ### Gestione Attività
   * [Elenchi delle Attività Inserite](Manuale-Utente-Elenchi-Attivita-Inserite)
   * [Inserimento di una nuova Attività](Manuale-Utente-Inserimento-nuova-Attivita)
+  * [Completamento di una Attività](Manuale-Utente-Completamento-Attivita)
 * ### Gestione delle Lezioni Individuali
   * [Elenchi delle Lezioni Individuali Inserite](Manuale-Utente-Elenchi-Lezioni-Individuali-Inserite)
   * [Inserimento delle Lezioni Individuali (Wizard Lezioni)](Manuale-Utente-Inserimento-Lezioni-Individuali-Wizard)
