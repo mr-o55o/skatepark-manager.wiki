@@ -1,11 +1,12 @@
 ## Indice dei contenuti
-* [Gestione Utenti](Manuale-Utente-Gestione-Utenti)
+* ### Gestione Utenti
   * [Registrazione nuovo Utente](Manuale-Utente-Registrazione-nuovo-Utente)
   * [Modifica Utente](Manuale-Utente-Modifica-Utente)
-  * [Attiva / Disattiva Utente](Manuale-Utente-Attiva-Disattiva-Utente)
-  * [Inserimento Disponibilità Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
-  * [Inserimento Disponibilità Utente (Wizard Disponibilità)](Manuale-Utente-Inserimento-Disponibilita-Utente-Wizard)
-  * [Calendario Disponibilità Utente](Manuale-Utente-Calendario-Disponibilita-Utente)
+  * [Attivazione / Disattivazione Utente](Manuale-Utente-Attiva-Disattiva-Utente)
+  * #### Gestione Disponibilità
+  * * [Inserimento Disponibilità Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
+  * * [Inserimento Disponibilità Utente (Wizard Disponibilità)](Manuale-Utente-Inserimento-Disponibilita-Utente-Wizard)
+  * * [Calendario Disponibilità Utente](Manuale-Utente-Calendario-Disponibilita-Utente)
 * [Gestione Atleti](Manuale-Utente-Gestione-Atleti)
   * [Registrazione nuovo Atleta](Manuale-Utente-Registrazione-nuovo-Atleta)
   * [Modifica Atleta](Manuale-Utente-Modifica-Atleta)
