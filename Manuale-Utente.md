@@ -5,3 +5,4 @@
 * [Gestione Lezioni](Manuale-Utente:-Gestione-Lezioni)
 * [Gestione Corsi](Manuale-Utente:-Gestione-Corsi)
 * [Calendari Eventi](Manuale-Utente:-Calendari-Eventi)
+* [Amministrazione](Manuale-Utente:-Amministrazione)
