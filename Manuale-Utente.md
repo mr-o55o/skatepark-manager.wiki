@@ -1,7 +1,8 @@
 ## Indice dei contenuti
 * ### Gestione degli Utenti
   * [Registrazione nuovo Utente](Manuale-Utente-Registrazione-nuovo-Utente)
-  * [Modifica Utente](Manuale-Utente-Modifica-Utente)
+  * [Visualizzazione dei dati di un Utente](Manuale-Utente-Visualizzazione-Utente)
+  * [Modifica dei dati di un Utente](Manuale-Utente-Modifica-Utente)
   * [Attivazione / Disattivazione Utente](Manuale-Utente-Attiva-Disattiva-Utente)
   * #### Gestione delle Disponibilità degli Utenti
     * [Inserimento della Disponibilità di Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
@@ -9,18 +10,22 @@
     * [Calendario delle Disponibilità degli Utenti](Manuale-Utente-Calendario-Disponibilita-Utente)
 * ### Gestione Atleti
   * [Inserimento di un nuovo Atleta](Manuale-Utente-Inserimento-nuovo-Atleta)
-  * [Modifica di un Atleta](Manuale-Utente-Modifica-Atleta)
+  * [Visualizzazione dei dati di un Atleta](Manuale-Utente-Visualizzazione-Atleta)
+  * [Modifica dei dati di un Atleta](Manuale-Utente-Modifica-Atleta)
   * [Aggiornamento delle iscrizioni ASI e FISR di un Atleta](Manuale-Utente-Rinnovo-Iscrizioni-ASI-FISR)
   * #### Gestione dei Responsabili per gli Atleti minori
-    * [Inserimento nuovo Responsabile](Manuale-Utente-Inserimento-nuovo-Responsabile)
-    * [Modifica Responsabile per Atleta minore](Manuale-Utente-Modifica-Responsabile-per-Atleta-minore)
+    * [Inserimento nuovo Responsabile per un Atleta](Manuale-Utente-Inserimento-nuovo-Responsabile-Atleta)
+    * [Visualizzazione Responsabile per un Atleta](Manuale-Utente-Visualizzazione-Responsabile-Atleta)
+    * [Modifica Responsabile per un Atleta](Manuale-Utente-Modifica-Responsabile-per-Atleta)
 * ### Gestione Attività
   * [Elenchi delle Attività Inserite](Manuale-Utente-Elenchi-Attivita-Inserite)
+  * [Visualizzazione di una Attività](Manuale-Utente-Visualizzazione-Attivita)
   * [Inserimento di una nuova Attività](Manuale-Utente-Inserimento-nuova-Attivita)
   * [Completamento di una Attività](Manuale-Utente-Completamento-Attivita)
   * [Annullamento di una Attività](Manuale-Utente-Annullamento-Attivita)
 * ### Gestione delle Lezioni Individuali
-  * [Elenchi delle Lezioni Individuali Inserite](Manuale-Utente-Elenchi-Lezioni-Individuali-Inserite)
+  * [Elenchi delle Lezioni Individuali](Manuale-Utente-Elenchi-Lezioni-Individuali)
+  * [Visualizzazione di una Lezione Individuale](Manuale-Utente-Visualizzazione-Lezione-Individuale)
   * [Inserimento delle Lezioni Individuali (Wizard Lezioni)](Manuale-Utente-Inserimento-Lezioni-Individuali-Wizard)
   * [Prenotazione di una Lezione Individuale](Manuale-Utente-Prenotazione-Lezione-Individuale)
   * [Completamento di una Lezione Individuale](Manuale-Utente-Completamento-Lezione-Individuale)
@@ -30,6 +35,7 @@
     * [Assegnazione di un Pacchetto di Lezioni Individuali](Manuale-Utente-Attribuzione-Pacchetto-Lezioni-Individuali)
 * ### Gestione dei Corsi
   * [Elenchi dei Corsi](Manuale-Utente-Elenchi-Corsi)
+  * [Visualizzazione di un Corso](Manuale-Utente-Visualizzazione-Corso)
   * [Inserimento di un nuovo Corso](Manuale-Utente-Inserimento-nuovo-Corso)
   * [Pianificazione di un Corso](Manuale-Utente-Pianificazione-Corso)
   * [Attivazione di un Corso](Manuale-Utente-Attivazione-Corso)
@@ -42,6 +48,7 @@
     * [Aggiornamento flag "pagato"](Manuale-Utente-Aggiornamento-flag-pagato)
   * #### Gestione delle Sessioni dei Corsi
     * [Inserimento di una Sessione di un Corso](Manuale-Utente-Inserimento-Sessione-Corso)
+    * [Visualizzazione di una Sessione di un Corso](Manuale-Utente-Visualizzazione-Sessione-Corso)
     * [Completamento Sessione di un Corso](Manuale-Utente-Completamento-Sessione-Corso)
     * [Annullamento Sessione di un Corso](Manuale-Utente-Annullamento-Sessione-Corso)
     * ##### Gestione Istruttori delle Sessioni dei Corsi
