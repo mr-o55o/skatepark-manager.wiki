@@ -1,0 +1,1 @@
+Consente di inserire più giornate di disponibilità per un utente, indicando un periodo di tempo ed un elenco di giorni della settimana per cui l'utente è disponibile.
