@@ -5,7 +5,7 @@
   * [Modifica dei dati di un Utente](Manuale-Utente-Modifica-dati-Utente)
   * [Attivazione / Disattivazione Utente](Manuale-Utente-Attiva-Disattiva-Utente)
   * #### Gestione delle Disponibilità degli Utenti
-    * [Inserimento della Disponibilità di Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
+    * [Inserimento della Disponibilità di un Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
     * [Inserimento delle Disponibilità di un Utente (Wizard Disponibilità)](Manuale-Utente-Inserimento-Disponibilita-Utente-Wizard)
     * [Calendario delle Disponibilità degli Utenti](Manuale-Utente-Calendario-Disponibilita-Utente)
 * ### Gestione Atleti
