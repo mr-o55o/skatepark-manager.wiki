@@ -42,5 +42,6 @@
       * [Eliminazione Istruttore della Sessione del Corso](Manuale-Utente-Eliminazione-Istruttore-Sessione-Corso)
     * ##### Gestione dei Registri delle Sessioni dei Corsi
       * [Creazione del Registro Sessione di un Corso](Manuale-Utente-Creazione-Registro-Sessione-Corso)
+      * [Aggiornamento del Registro Sessione di un Corso](Manuale-Utente-Aggiornamento-Registro-Sessione-Corso)
 * ### Calendari Eventi
 * ### Amministrazione
