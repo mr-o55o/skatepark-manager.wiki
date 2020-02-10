@@ -41,6 +41,7 @@
     * [Eliminazione dell'Iscrizione di un Atleta ad un Corso](Manuale-Utente-Eliminazione-Iscrizione-Atleta-Corso)
     * [Aggiornamento flag "pagato"](Manuale-Utente-Aggiornamento-flag-pagato)
   * #### Gestione delle Sessioni dei Corsi
+    * [Inserimento di una Sessione di un Corso](Manuale-Utente-Inserimento-Sessione-Corso)
     * [Completamento Sessione di un Corso](Manuale-Utente-Completamento-Sessione-Corso)
     * [Annullamento Sessione di un Corso](Manuale-Utente-Annullamento-Sessione-Corso)
     * ##### Gestione Istruttori delle Sessioni dei Corsi
