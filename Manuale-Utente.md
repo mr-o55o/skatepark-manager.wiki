@@ -1,6 +1,6 @@
 ## Indice dei contenuti
 * ### Gestione degli Utenti
-  * [Registrazione di un nuovo Utente](Manuale-Utente-Registrazione-nuovo-Utente)
+  * [Inserimento di un nuovo Utente](Manuale-Utente-Inserimento-nuovo-Utente)
   * [Visualizzazione dei dati di un Utente](Manuale-Utente-Visualizzazione-dati-Utente)
   * [Modifica dei dati di un Utente](Manuale-Utente-Modifica-dati-Utente)
   * [Attivazione / Disattivazione Utente](Manuale-Utente-Attiva-Disattiva-Utente)
