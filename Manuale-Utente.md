@@ -45,21 +45,24 @@
   * #### Gestione delle Iscrizioni ai Corsi
     * [Iscrizione Atleta a Corso](Manuale-Utente-Iscrizione-Atleta-a-Corso)
     * [Eliminazione dell'Iscrizione di un Atleta ad un Corso](Manuale-Utente-Eliminazione-Iscrizione-Atleta-Corso)
-    * [Aggiornamento flag "pagato"](Manuale-Utente-Aggiornamento-flag-pagato)
+    * [Aggiornamento flag "pagato" per una iscrizione ad un corso](Manuale-Utente-Aggiornamento-flag-pagato)
   * #### Gestione delle Sessioni dei Corsi
     * [Inserimento di una Sessione di un Corso](Manuale-Utente-Inserimento-Sessione-Corso)
     * [Visualizzazione di una Sessione di un Corso](Manuale-Utente-Visualizzazione-Sessione-Corso)
-    * [Completamento Sessione di un Corso](Manuale-Utente-Completamento-Sessione-Corso)
-    * [Annullamento Sessione di un Corso](Manuale-Utente-Annullamento-Sessione-Corso)
+    * [Completamento della Sessione di un Corso](Manuale-Utente-Completamento-Sessione-Corso)
+    * [Annullamento della Sessione di un Corso](Manuale-Utente-Annullamento-Sessione-Corso)
     * ##### Gestione degli Istruttori delle Sessioni dei Corsi
       * [Associazione di un Istruttore alla Sessione di un Corso](Manuale-Utente-Associazione-Istruttore-Sessione-Corso)
       * [Disassociazione di un Istruttore dalla Sessione di un Corso](Manuale-Utente-Disassociazione-Istruttore-Sessione-Corso)
     * ##### Gestione dei Registri delle Sessioni dei Corsi
-      * [Creazione del Registro Sessione di un Corso](Manuale-Utente-Creazione-Registro-Sessione-Corso)
-      * [Aggiornamento del Registro Sessione di un Corso](Manuale-Utente-Aggiornamento-Registro-Sessione-Corso)
+      * [Creazione del Registro Presenze della Sessione di un Corso](Manuale-Utente-Creazione-Registro-Sessione-Corso)
+      * [Aggiornamento del Registro Presenze della Sessione di un Corso](Manuale-Utente-Aggiornamento-Registro-Sessione-Corso)
 * ### Gestione Eventi
   * [Calendario di tutti gli Eventi](Manuale-Utente-Calendario-Eventi)
   * [Calendario delle Attività](Manuale-Utente-Calendario-Attivita)
   * [Calendario delle Lezioni Individuali](Manuale-Utente-Calendario-Lezioni-Individuali)
   * [Calendario dei Corsi](Manuale-Utente-Calendario-Corsi)
   * [Elenco Eventi nel giorno](Manuale-Utente-Elenco-Eventi-Giorno)
+* ### Amministrazione
+  * #### Gestione della Configurazione
+  * #### Archiviazione Dati 
