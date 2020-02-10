@@ -18,6 +18,7 @@
   * [Elenchi delle Attività Inserite](Manuale-Utente-Elenchi-Attivita-Inserite)
   * [Inserimento di una nuova Attività](Manuale-Utente-Inserimento-nuova-Attivita)
   * [Completamento di una Attività](Manuale-Utente-Completamento-Attivita)
+  * [Annullamento di una Attività](Manuale-Utente-Annullamento-Attivita)
 * ### Gestione delle Lezioni Individuali
   * [Elenchi delle Lezioni Individuali Inserite](Manuale-Utente-Elenchi-Lezioni-Individuali-Inserite)
   * [Inserimento delle Lezioni Individuali (Wizard Lezioni)](Manuale-Utente-Inserimento-Lezioni-Individuali-Wizard)
@@ -33,7 +34,7 @@
   * [Pianificazione di un Corso](Manuale-Utente-Pianificazione-Corso)
   * [Attivazione di un Corso](Manuale-Utente-Attivazione-Corso)
   * [Completamento di un Corso](Manuale-Utente-Completamento-Corso)
-  * [Cancellazione di un Corso](Manuale-Utente-Cancellazione-Corso)
+  * [Annullamento di un Corso](Manuale-Utente-Cancellazione-Corso)
   * [Eliminazione di un Corso](Manuale-Utente-Eliminazione-Corso)
   * #### Gestione delle Iscrizioni ai Corsi
     * [Iscrizione Atleta a Corso](Manuale-Utente-Iscrizione-Atleta-a-Corso)
@@ -48,5 +49,9 @@
     * ##### Gestione dei Registri delle Sessioni dei Corsi
       * [Creazione del Registro Sessione di un Corso](Manuale-Utente-Creazione-Registro-Sessione-Corso)
       * [Aggiornamento del Registro Sessione di un Corso](Manuale-Utente-Aggiornamento-Registro-Sessione-Corso)
-* ### Calendari Eventi
-* ### Amministrazione
+* ### Gestione Eventi
+  * [Calendario di tutti gli Eventi](Manuale-Utente-Calendario-Eventi)
+  * [Calendario delle Attività](Manuale-Utente-Calendario-Attivita)
+  * [Calendario delle Lezioni Individuali](Manuale-Utente-Calendario-Lezioni-Individuali)
+  * [Calendario dei Corsi](Manuale-Utente-Calendario-Corsi)
+  * [Elenco Eventi nel giorno](Manuale-Utente-Elenco-Eventi-Giorno)
