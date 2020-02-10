@@ -25,14 +25,20 @@
   * [Annullamento Lezione Individuale](Manuale-Utente-Annullamento-Lezione-Individuale)
   * #### Gestione dei Pacchetti di Lezioni Individuali
     * [Elenchi Pacchetti di Lezioni Individuali](Manuale-Utente-Elenchi-Pacchetti-di-Lezioni-Individuali)
-    * [Assegnazione Pacchetto di Lezioni Individuali](Manuale-Utente-Attribuzione-Pacchetto-di-Lezioni-Individuali)
+    * [Assegnazione Pacchetto di Lezioni Individuali](Manuale-Utente-Attribuzione-Pacchetto-Lezioni-Individuali)
 * ### Gestione dei Corsi
   * [Elenchi Corsi](Manuale-Utente-Elenchi-Corsi)
   * [Creazione nuovo Corso](Manuale-Utente-Creazione-nuovo-Corso)
   * [Pianificazione Corso](Manuale-Utente-Pianificazione-Corso)
   * #### Gestione delle Iscrizioni ai Corsi
     * [Iscrizione Atleta a Corso](Manuale-Utente-Iscrizione-Atleta-a-Corso)
-    * [Eliminazione dell'Iscrizione di un Atleta ad un Corso](Manuale-Utente-Eliminazione-Iscrizione-Atleta-a-Corso)
+    * [Eliminazione dell'Iscrizione di un Atleta ad un Corso](Manuale-Utente-Eliminazione-Iscrizione-Atleta-Corso)
     * [Aggiornamento flag "pagato"](Manuale-Utente-Aggiornamento-flag-pagato)
+  * #### Gestione delle Sessioni dei Corsi
+    * [Completamento Sessione di un Corso](Manuale-Utente-Completamento-Sessione-Corso)
+    * [Annullamento Sessione di un Corso](Manuale-Utente-Annullamento-Sessione-Corso)
+    * ##### Gestione Istruttori delle Sessioni dei Corsi
+      * [Inserimento Istruttore della Sessione del Corso](Manuale-Utente-Inserimento-Istruttore-Sessione-Corso)
+      * [Eliminazione Istruttore della Sessione del Corso](Manuale-Utente-Eliminazione-Istruttore-Sessione-Corso)
 * ### Calendari Eventi
 * ### Amministrazione
