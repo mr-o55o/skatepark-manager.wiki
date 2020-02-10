@@ -1,0 +1,1 @@
+Consente di inserire la disponibilità di un utente per una giornata.
