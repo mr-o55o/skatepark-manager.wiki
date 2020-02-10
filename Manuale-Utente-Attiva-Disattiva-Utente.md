@@ -1,0 +1,1 @@
+Consente di modificare lo stato di un Utente, l'utente non attivo non può effettuare login al sistema e non compare tra quelli selezionabili per gli elementi che richiedono l'associazione con gli utenti.
