@@ -1,6 +1,8 @@
 ## Indice dei contenuti
 * [Gestione Utenti](Manuale-Utente-Gestione-Utenti)
-* * [Registrazione nuovo Utente](Manuale-Utente-Registrazione-nuovo-Utente)
+  * [Registrazione nuovo Utente](Manuale-Utente-Registrazione-nuovo-Utente)
+  * [Modifica dati Utente](Manuale-Utente-Modifica-dati-Utente)
+  * [Attiva / Disattiva Utente](Manuale-Utente-Attiva-Disattiva-Utente)
 * [Gestione Atleti](Manuale-Utente-Gestione-Atleti)
 * [Gestione Attività](Manuale-Utente-Gestione-Attività)
 * [Gestione Lezioni](Manuale-Utente-Gestione-Lezioni)
