@@ -2,7 +2,7 @@
 * ### Gestione degli Utenti
   * [Registrazione di un nuovo Utente](Manuale-Utente-Registrazione-nuovo-Utente)
   * [Visualizzazione dei dati di un Utente](Manuale-Utente-Visualizzazione-dati-Utente)
-  * [Modifica dei dati di un Utente](Manuale-Utente-Modifica-Utente)
+  * [Modifica dei dati di un Utente](Manuale-Utente-Modifica-dati-Utente)
   * [Attivazione / Disattivazione Utente](Manuale-Utente-Attiva-Disattiva-Utente)
   * #### Gestione delle Disponibilità degli Utenti
     * [Inserimento della Disponibilità di Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
