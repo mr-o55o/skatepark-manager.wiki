@@ -4,9 +4,9 @@
   * [Modifica Utente](Manuale-Utente-Modifica-Utente)
   * [Attivazione / Disattivazione Utente](Manuale-Utente-Attiva-Disattiva-Utente)
   * #### Gestione Disponibilità
-  *  * [Inserimento Disponibilità Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
-  *  * [Inserimento Disponibilità Utente (Wizard Disponibilità)](Manuale-Utente-Inserimento-Disponibilita-Utente-Wizard)
-  *  * [Calendario Disponibilità Utente](Manuale-Utente-Calendario-Disponibilita-Utente)
+    * [Inserimento Disponibilità Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
+    * [Inserimento Disponibilità Utente (Wizard Disponibilità)](Manuale-Utente-Inserimento-Disponibilita-Utente-Wizard)
+    * [Calendario Disponibilità Utente](Manuale-Utente-Calendario-Disponibilita-Utente)
 * [Gestione Atleti](Manuale-Utente-Gestione-Atleti)
   * [Registrazione nuovo Atleta](Manuale-Utente-Registrazione-nuovo-Atleta)
   * [Modifica Atleta](Manuale-Utente-Modifica-Atleta)
