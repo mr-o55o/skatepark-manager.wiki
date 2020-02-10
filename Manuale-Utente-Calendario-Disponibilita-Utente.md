@@ -1,0 +1,1 @@
+Consente di visualizzare le giornate di disponibilità per gli utenti.
