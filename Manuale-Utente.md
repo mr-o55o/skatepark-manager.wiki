@@ -3,7 +3,7 @@
   * [Registrazione nuovo Utente](Manuale-Utente-Registrazione-nuovo-Utente)
   * [Modifica Utente](Manuale-Utente-Modifica-Utente)
   * [Attiva / Disattiva Utente](Manuale-Utente-Attiva-Disattiva-Utente)
-  * [Inserimento Disponibilità Utente](Manuale-Utente-Inserimento-Disponibilita-Utente)
+  * [Inserimento Disponibilità Utente (Wizard Disponibilità)](Manuale-Utente-Inserimento-Disponibilita-Utente)
   * [Calendario Disponibilità Utente](Manuale-Utente-Calendario-Disponibilita-Utente)
 * [Gestione Atleti](Manuale-Utente-Gestione-Atleti)
   * [Registrazione nuovo Atleta](Manuale-Utente-Registrazione-nuovo-Atleta)
