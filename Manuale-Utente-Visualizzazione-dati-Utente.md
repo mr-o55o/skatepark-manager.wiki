@@ -1,0 +1,1 @@
+Consente la visualizzazione dei dati relativi ad un Utente.
