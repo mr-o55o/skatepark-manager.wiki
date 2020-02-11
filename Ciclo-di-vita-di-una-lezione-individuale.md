@@ -6,12 +6,14 @@
 * Annullata dallo staff
 * Annullata su richiesta dell'atleta
 
-# Passaggi di stato
-### Da Bozza a Prenotata
+## Passaggi di stato
+### Pianificazione: da Bozza a Pianificata
 
-### Da Prenotata a Completata
+### Prenotazione: da Pianificata a Prenotata
 
-### Da Prenotata a Annullata (Staff o Atleta)
+### Completamento: da Prenotata a Completata
+
+### Annullamento: da Prenotata a Annullata (Staff o Atleta)
 
 
 
