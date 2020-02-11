@@ -15,12 +15,12 @@ Valorizza la proprietà Evento Associato.
 * La lezione deve essere in bozza.
 
 ### Prenotazione: da Pianificata a Prenotata
-Valorizza la proprietà Atleta.
+Valorizza la proprietà Atleta, verificando che non sia impegnato in altre Lezioni o Corsi che si svolgono nello stesso periodo.
 * la lezione deve essere Pianificata.
 
 ### Completamento: da Prenotata a Completata
 * la lezione deve avere lo stato Prenotata.
-* la lezione deve avere l'atleta (che non sia impegnato in altri servizi nello stesso periodo).
+* la lezione deve avere l'atleta.
 * la lezione deve avere l'istruttore con lo stato attivo (che non sia impegnato in altre attività nello stesso periodo).
 
 ### Annullamento: da Prenotata o Pianificata a Annullata (Staff o Atleta)
