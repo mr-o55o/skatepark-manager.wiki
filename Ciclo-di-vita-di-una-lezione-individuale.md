@@ -20,8 +20,8 @@ Valorizza la proprietà Atleta.
 
 ### Completamento: da Prenotata a Completata
 * la lezione deve avere lo stato Prenotata.
-* la lezione deve avere l'atleta.
-* la lezione deve avere l'istruttore con lo stato attivo.
+* la lezione deve avere l'atleta (che non sia impegnato in altri servizi nello stesso periodo).
+* la lezione deve avere l'istruttore con lo stato attivo (che non sia impegnato in altre attività nello stesso periodo).
 
 ### Annullamento: da Prenotata o Pianificata a Annullata (Staff o Atleta)
 * la lezione deve avere lo stato Pianificata o Prenotata.
