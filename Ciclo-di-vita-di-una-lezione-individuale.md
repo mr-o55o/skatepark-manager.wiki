@@ -5,6 +5,7 @@
 * Completata
 * Annullata dallo staff
 * Annullata su richiesta dell'atleta
+## Creazione di una Lezione Individuale
 
 ## Passaggi di stato
 ### Pianificazione: da Bozza a Pianificata
@@ -12,6 +13,7 @@ Valorizza la proprietà Evento Associato.
 * La lezione deve essere in bozza.
 
 ### Prenotazione: da Pianificata a Prenotata
+Valorizza la proprietà Atleta.
 * la lezione deve essere Pianificata.
 
 ### Completamento: da Prenotata a Completata
@@ -22,6 +24,11 @@ Valorizza la proprietà Evento Associato.
 ### Annullamento: da Prenotata o Pianificata a Annullata (Staff o Atleta)
 * la lezione deve avere lo stato Pianificata o Prenotata.
 
+## Modifica di una Lezione Individuale
+In una lezione in stato di Bozza, Pianificata e Prenotata, è possibile modificare le seguenti proprietà:
+* Istruttore
+
+## Eliminazione di una Lezione Individuale.
 Le lezioni in stato Bozza possono essere eliminate.
 
 ***
