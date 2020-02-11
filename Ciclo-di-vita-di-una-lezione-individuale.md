@@ -5,7 +5,9 @@
 * Completata
 * Annullata dallo staff
 * Annullata su richiesta dell'atleta
+
 ## Creazione di una Lezione Individuale
+Una Lezione individuale può essere creata come Bozza o come Pianificata (fornendo anche la proprietà Evento), in entrambi i casi occorre l'attributo tipo di lezione.
 
 ## Passaggi di stato
 ### Pianificazione: da Bozza a Pianificata
