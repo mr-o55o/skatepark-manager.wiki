@@ -1,4 +1,4 @@
-# Possibili stati di una lezione individuale:
+## Possibili stati di una lezione individuale:
 * Bozza
 * Pianificata
 * Prenotata
@@ -7,11 +7,11 @@
 * Annullata su richiesta dell'atleta
 
 # Passaggi di stato
-## Da Bozza a Prenotata
+### Da Bozza a Prenotata
 
-## Da Prenotata a Completata
+### Da Prenotata a Completata
 
-## Da Prenotata a Annullata (Staff o Atleta)
+### Da Prenotata a Annullata (Staff o Atleta)
 
 
 
