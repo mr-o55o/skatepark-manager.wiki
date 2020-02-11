@@ -11,12 +11,15 @@ Una Lezione individuale può essere creata come Bozza o come Pianificata (fornen
 
 ## Passaggi di stato
 ### Pianificazione: da Bozza a Pianificata
-Valorizza la proprietà Evento Associato.
+Valorizza le proprietà Evento Associato e Istruttore.
 * La lezione deve essere in bozza.
+* L'istruttore non deve essere impegnato in altri Corsi, Lezioni o Attività che cadono nello stesso periodo.
 
 ### Prenotazione: da Pianificata a Prenotata
-Valorizza la proprietà Atleta, verificando che non sia impegnato in altre Lezioni o Corsi che si svolgono nello stesso periodo.
+Valorizza la proprietà Atleta.
 * la lezione deve essere Pianificata.
+* la lezione deve avere un Atleta non impegnato in altre Lezioni o Sessioni di Corso che cadono nello stesso periodo.
+
 
 ### Completamento: da Prenotata a Completata
 * la lezione deve avere lo stato Prenotata.
