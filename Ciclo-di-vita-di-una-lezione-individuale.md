@@ -1,4 +1,5 @@
-## Possibili stati di una lezione individuale:
+## Stati di una lezione individuale
+Durante la sua vita una lezione individuale può assumere i seguenti stati:
 * Bozza
 * Pianificata
 * Prenotata
