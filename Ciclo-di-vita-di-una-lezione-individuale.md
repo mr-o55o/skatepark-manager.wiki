@@ -10,6 +10,9 @@ Durante la sua vita una lezione individuale può assumere i seguenti stati:
 ## Creazione di una Lezione Individuale
 Una Lezione individuale può essere creata come _Bozza_ o come _Pianificata_ (fornendo anche la proprietà Evento), in entrambi i casi occorre l'attributo tipo di lezione.
 
+#### Proprietà Richieste
+* Tipo di Lezione
+
 ## Passaggi di stato
 Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individuali e sono descritte le condizioni necessarie per poterli effettuare.
 
