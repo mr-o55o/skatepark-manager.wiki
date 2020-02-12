@@ -1,1 +1,1 @@
-Fa in modo di rendere il sistema non accessibile agli utenti che non abbiamo il ruolo _Administrators_.
+Fa in modo di rendere il sistema accessibile ai soli utenti che hanno il ruolo _Administrators_.
