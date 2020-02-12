@@ -11,6 +11,7 @@ Durante la sua vita una lezione individuale può assumere i seguenti stati:
 Una Lezione individuale può essere creata come Bozza o come Pianificata (fornendo anche la proprietà Evento), in entrambi i casi occorre l'attributo tipo di lezione.
 
 ## Passaggi di stato
+
 ### Pianificazione: da Bozza a Pianificata
 
 #### Proprietà richieste
@@ -32,8 +33,8 @@ Una Lezione individuale può essere creata come Bozza o come Pianificata (fornen
 
 #### Requisiti
 * la lezione deve essere Pianificata.
-* la lezione deve avere un Atleta non impegnato in altre Lezioni o Sessioni di Corso che cadono nello stesso periodo.
-
+* L'Atleta non deve essere impegnato in altre Lezioni o Sessioni di Corso che cadono nello stesso periodo.
+* L'istruttore non deve essere impegnato in altri Corsi, Lezioni o Attività che cadono nello stesso periodo.
 
 ### Completamento: da Prenotata a Completata
 
