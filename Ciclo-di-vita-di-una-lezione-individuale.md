@@ -33,9 +33,11 @@ Valorizza la proprietà Atleta.
 In una lezione in stato di Bozza è possibile modificare le seguenti proprietà:
 * Istruttore
 * Tipo di lezione
+
 In una lezione in stato Pianificata è possibile modificare le seguenti proprietà:
 * Istruttore
-In una lezione in stato Prenotata è possibiel modificare le seguenti proprietà:
+
+In una lezione in stato Prenotata è possibile modificare le seguenti proprietà:
 * Istruttore
 
 ## Eliminazione di una Lezione Individuale.
