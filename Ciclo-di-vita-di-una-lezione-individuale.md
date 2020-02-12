@@ -25,6 +25,7 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 #### Requisiti
 * La lezione deve essere in _Bozza_.
 * L'istruttore deve essere un utente attivo e non deve essere impegnato in altri Corsi, Lezioni o Attività che cadono nello stesso periodo.
+* Le date di inizio e fine dell'evento associato devono essere nel futuro.
 
 ### Prenotazione: da Pianificata a Prenotata
 
@@ -37,6 +38,7 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 * la lezione deve essere _Pianificata_.
 * L'Atleta non deve essere impegnato in altre Lezioni o Sessioni di Corso che cadono nello stesso periodo.
 * L'istruttore deve essere un utente attivo e non deve essere impegnato in altri Corsi, Lezioni o Attività che cadono nello stesso periodo.
+* Le date di inizio e fine dell'evento associato devono essere nel futuro.
 
 ### Completamento: da Prenotata a Completata
 
@@ -47,6 +49,7 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 
 #### Requisiti
 * la lezione deve avere lo stato _Prenotata_.
+* Le date di inizio e fine dell'evento associato devono essere nel futuro.
 
 ### Annullamento: da Prenotata o Pianificata a Annullata (Staff o Atleta)
 
