@@ -14,6 +14,7 @@ Una Lezione individuale può essere creata come Bozza o come Pianificata (fornen
 ### Pianificazione: da Bozza a Pianificata
 
 #### Proprietà richieste
+* Tipo lezione
 * Evento Associato
 * Istruttore
 
@@ -24,21 +25,38 @@ Una Lezione individuale può essere creata come Bozza o come Pianificata (fornen
 ### Prenotazione: da Pianificata a Prenotata
 
 #### Proprietà richieste
+* Tipo
 * Evento Associato
 * Atleta
+* Istruttore
 
 #### Requisiti
-Valorizza la proprietà Atleta.
 * la lezione deve essere Pianificata.
 * la lezione deve avere un Atleta non impegnato in altre Lezioni o Sessioni di Corso che cadono nello stesso periodo.
 
 
 ### Completamento: da Prenotata a Completata
+
+#### Proprietà richieste
+* Tipo
+* Evento Associato
+* Istruttore
+* Atleta
+
+#### Requisiti
 * la lezione deve avere lo stato Prenotata.
 * la lezione deve avere l'atleta.
 * la lezione deve avere l'istruttore con lo stato attivo.
 
 ### Annullamento: da Prenotata o Pianificata a Annullata (Staff o Atleta)
+
+#### Proprietà richieste
+* Tipo
+* Evento Associato
+* Istruttore
+* Atleta
+
+#### Requisiti
 * la lezione deve avere lo stato Pianificata o Prenotata.
 
 ## Modifica di una Lezione Individuale
