@@ -12,7 +12,12 @@ Una Lezione individuale può essere creata come Bozza o come Pianificata (fornen
 
 ## Passaggi di stato
 ### Pianificazione: da Bozza a Pianificata
-Valorizza le proprietà Evento Associato e Istruttore.
+
+#### Elementi richiesti
+* Evento Associato
+* Istruttore
+
+#### Requisiti
 * La lezione deve essere in bozza.
 * L'istruttore non deve essere impegnato in altri Corsi, Lezioni o Attività che cadono nello stesso periodo.
 
