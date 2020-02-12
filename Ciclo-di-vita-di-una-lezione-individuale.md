@@ -53,7 +53,7 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 * Atleta
 
 #### Requisiti
-* la lezione deve avere lo stato _Pianificata_ o `Prenotata`.
+* la lezione deve avere lo stato _Pianificata_ o _Prenotata_.
 
 ## Modifica di una Lezione Individuale
 In una lezione in stato di _Bozza_ è possibile modificare le seguenti proprietà:
