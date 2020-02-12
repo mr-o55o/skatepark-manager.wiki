@@ -41,6 +41,8 @@ In una lezione in stato Pianificata è possibile modificare le seguenti propriet
 In una lezione in stato Prenotata è possibile modificare le seguenti proprietà:
 * Istruttore
 
+Una lezione in stato Completata o Cancellata (su richiesta dello Staff o dell'Atleta) non può essere modificata.
+
 ## Eliminazione di una Lezione Individuale.
 Le lezioni in stato Bozza possono essere eliminate.
 
