@@ -49,7 +49,7 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 
 #### Requisiti
 * la lezione deve avere lo stato _Prenotata_.
-* Le date di inizio e fine dell'evento associato devono essere nel futuro.
+* Le date di inizio e fine dell'evento associato devono essere nel passato.
 
 ### Annullamento: da Prenotata o Pianificata a Annullata (Staff o Atleta)
 
