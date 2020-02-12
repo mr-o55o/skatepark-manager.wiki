@@ -16,7 +16,6 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 ### Pianificazione: da Bozza a Pianificata
 
 #### Proprietà richieste
-* Tipo lezione
 * Evento Associato
 * Istruttore
 
@@ -27,7 +26,6 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 ### Prenotazione: da Pianificata a Prenotata
 
 #### Proprietà richieste
-* Tipo
 * Evento Associato
 * Atleta
 * Istruttore
@@ -40,7 +38,6 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 ### Completamento: da Prenotata a Completata
 
 #### Proprietà richieste
-* Tipo
 * Evento Associato
 * Istruttore
 * Atleta
@@ -51,7 +48,6 @@ Di seguito sono elencati i possibili passaggi di stato per le Lezioni Individual
 ### Annullamento: da Prenotata o Pianificata a Annullata (Staff o Atleta)
 
 #### Proprietà richieste
-* Tipo
 * Evento Associato
 * Istruttore
 * Atleta
