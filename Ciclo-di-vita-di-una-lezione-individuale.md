@@ -75,7 +75,7 @@ In una lezione in stato _Prenotata_ è possibile modificare le seguenti propriet
 Una lezione in stato _Completata_ o _Cancellata_ (su richiesta dello Staff o dell'Atleta) non può essere modificata.
 
 ## Eliminazione di una Lezione Individuale.
-Le lezioni in stato _Bozza_ possono essere eliminate.
+Le lezioni in stato _Bozza_ o _Pianificata_ possono essere eliminate.
 
 ***
 ### Argomenti Correlati
