@@ -1,5 +1,5 @@
 Skatepark Manager richiede il seguente ambiente applicativo:
 
-* PHP 7 o superiore
-* Cakephp 3.3 o superiore
-* Postgres 9 o superiore
+* Interprete PHP: 7 o superiore
+* Framework applicativo: Cakephp 3.6 
+* Database: Postgres 9 o superiore
