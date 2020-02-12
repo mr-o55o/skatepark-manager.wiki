@@ -7,20 +7,24 @@ Skatepark Manager è un'applicazione web basata sul framework CakePHP 3.x per su
 * ### Specifiche Tecniche
     * [Requisiti di sistema.](Requisiti-di-sistema)
     * [Installazione e configurazione.](Installazione-e-configurazione)
+
 * ### Utenti e ruoli
     * [Caratteristiche degli utenti.](Caratteristiche-degli-utenti)
     * [Ruoli.](ruoli)
     * [Autorizzazioni (Cakephp/ACL).](autorizzazioni)
     * [Disponibilità](Disponibilità).
+
 * ### Atleti
     * [Caratteristiche degli atleti.](Caratteristiche-degli-atleti)
     * [Registrazione di un atleta.](Registrazione-di-un-atleta)
     * [Gestione degli atleti.](Gestione-degli-atleti)
     * [Gestione delle iscrizioni ASI e FISR.](Gestione-delle-iscrizioni-asi-e-fisr)
     * Gestione dei responsabili (per gli atleti under 18).
+
 * ### Eventi
     * [Caratteristiche degli eventi.](Caratteristiche-degli-eventi)
     * [Ciclo di vita di un evento.](Ciclo-di-vita-di-un-evento)
+
 * ### Lezioni individuali
     * [Caratteristiche delle lezioni individuali.](Caratteristiche-delle-lezioni-individuali)
     * [Ciclo di vita di una lezione individuale.](Ciclo-di-vita-di-una-lezione-individuale)
@@ -28,6 +32,7 @@ Skatepark Manager è un'applicazione web basata sul framework CakePHP 3.x per su
     * **Tipi di lezione individuale.**
         * [Caratteristiche di un tipo di lezione individuale.](Caratteristiche-di-un-tipo-di-lezione-individuale)
         * [Attivazione e disattivazione di un tipo di lezione individuale.](Attivazione-e-disattivazione-di-un-tipo-di-lezione-individuale)
+
 * ### Pacchetti di lezioni individuali
     * [Caratteristiche dei pacchetti di lezioni individuali.](Caratteristiche-dei-pacchetti-di-lezioni-individuali)
     * Ciclo di vita di un pacchetto di lezioni individuali.
@@ -36,13 +41,20 @@ Skatepark Manager è un'applicazione web basata sul framework CakePHP 3.x per su
     * **Pacchetti di lezioni individuali assegnati**
         * Caratteristiche dei pacchetti di lezioni individuali assegnati.
         * Attribuzione dei pacchetti di lezioni individuali agli atleti.
+
 * ### Corsi
     * Caratteristiche dei corsi.
+    * Caratteristiche delle iscrizioni ad un corso.
     * Caratteristiche delle sessioni di un corso.
+    * Caratteristiche dell'associazione di un atleta ad una sessione di un corso (Partecipazione).
+    * Caratteristiche dell'associazione di un istruttore ad una sessione di corso.
     * Ciclo di vita di un corso.
+    * Ciclo di vita di una iscrizione ad un corso.
     * Ciclo di vita di una sessione di un corso.
+    * Ciclo di vita di una partecipazione ad un corso.
     * Gestione dei corsi.
     * Gestione delle sessioni di un corso.
+
 * ### Attività
     * [Caratteristiche delle attività.](Caratteristiche-delle-attività)
     * [Ciclo di vita di una attività.](Ciclo-di-vita-di-una-attività)    
@@ -51,6 +63,7 @@ Skatepark Manager è un'applicazione web basata sul framework CakePHP 3.x per su
     * Eliminazione di una attività.
     * **Tipi di attività**
         * Caratteristiche dei tipi di attività.
+
 * ### Funzioni di Amministrazione
     * [Gestione Permessi/Autorizzazioni](Gestione-permessi-autorizzazioni)
     * [Archiviazione dei dati (Stagioni)](Archiviazione-dei-dati)
