@@ -1,1 +1,0 @@
-Gli eventi non hanno un proprio ciclo di vita, ma dipendono dall'elemento (attività, corso o lezione) a cui sono associati. Non sono al momento previste operazioni che modificano le proprietà di un evento.
