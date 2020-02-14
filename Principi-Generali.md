@@ -1,4 +1,4 @@
-L'applicazione consente la gestione delle seguenti Entità Logiche che modellano i servizi e le attività che si svolgono nello skatepark e gli attori a questi associati:
+L'applicazione consente la gestione delle seguenti Entità Logiche che modellano i servizi e le attività che si svolgono nello skatepark:
 * [Lezione Individuale](caratteristiche-delle-lezioni-individuali)
   * [Pacchetto di Lezioni Individuali](caratteristiche-dei-pacchetti-di-lezioni-individuali)
 * [Attività](caratteristiche-delle-attività)
