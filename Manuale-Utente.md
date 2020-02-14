@@ -47,6 +47,7 @@
   * #### Gestione delle Iscrizioni ai Corsi
     * [Iscrizione Atleta a Corso](Manuale-Utente-Iscrizione-Atleta-a-Corso)
     * [Eliminazione dell'Iscrizione di un Atleta ad un Corso](Manuale-Utente-Eliminazione-Iscrizione-Atleta-Corso)
+    * [Spostamento dell'Iscrizione di un Atleta ad un Corso](Manuale-Utente-Spostamento-Iscrizione-Atleta-Corso)
     * [Aggiornamento flag "pagato" per una iscrizione ad un corso](Manuale-Utente-Aggiornamento-flag-pagato)
   * #### Gestione delle Sessioni dei Corsi
     * [Inserimento di una Sessione di un Corso](Manuale-Utente-Inserimento-Sessione-Corso)
