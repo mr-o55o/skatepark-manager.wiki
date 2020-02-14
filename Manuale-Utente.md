@@ -13,6 +13,8 @@
   * [Visualizzazione dei dati di un Atleta](Manuale-Utente-Visualizzazione-Atleta)
   * [Modifica dei dati di un Atleta](Manuale-Utente-Modifica-Atleta)
   * [Aggiornamento delle iscrizioni ASI e FISR di un Atleta](Manuale-Utente-Rinnovo-Iscrizioni-ASI-FISR)
+  * [Importazione Atleti da file CSV](Manuale-Utente-Importazione-Atleti-da-file-CSV)
+  * [Esportazione Atleti su file CSV](Manuale-Utente-Esportazione-Atleti-su-file-CSV)
   * #### Gestione dei Responsabili per gli Atleti minori
     * [Inserimento nuovo Responsabile per un Atleta](Manuale-Utente-Inserimento-nuovo-Responsabile-Atleta)
     * [Visualizzazione Responsabile per un Atleta](Manuale-Utente-Visualizzazione-Responsabile-Atleta)
