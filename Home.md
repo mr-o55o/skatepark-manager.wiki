@@ -50,9 +50,9 @@ Skatepark Manager è un'applicazione web basata sul framework CakePHP 3.x per su
     * Iscrizioni ai corsi
       * Caratteristiche delle iscrizioni ad un corso
     * Sessioni dei corsi
-    * Caratteristiche delle sessioni di un corso
-    * Partecipazione alle sessioni di un corso
-      * Caratteristiche dell'associazione di un atleta ad una sessione di un corso (Partecipazione).
+      * Caratteristiche delle sessioni di un corso
+      * Partecipazione alle sessioni di un corso
+        * Caratteristiche dell'associazione di un atleta ad una sessione di un corso (Partecipazione).
     * Istruttore della sessione del corso
       * Caratteristiche dell'associazione di un istruttore ad una sessione di corso.
     * Ciclo di vita di un corso.
