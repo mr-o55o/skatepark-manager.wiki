@@ -6,4 +6,4 @@ L'applicazione consente la gestione delle seguenti Entità Logiche che modellano
  * [Sessioni dei Corsi](caratteristiche-delle-sessioni-dei-corsi)
 * [Utenti](caratteristiche-dei-corsi)
 * [Atleti](caratteristiche-degli-atleti)
- * [Responsabili per gli atleti under 18](caratteristiche-dei-responsabili)
+  * [Responsabili per gli atleti under 18](caratteristiche-dei-responsabili)
