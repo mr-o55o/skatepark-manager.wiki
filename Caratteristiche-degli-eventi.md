@@ -1,4 +1,4 @@
-Gli eventi rappresentato la collocazione temporale di attività, corsi e lezioni individuali.
+Gli eventi rappresentato la collocazione temporale dei servizi erogati e delle attività svolte.
 
 Un evento è caratterizzato dalle seguenti proprietà:
 * title
