@@ -31,11 +31,6 @@ Skatepark Manager è un'applicazione web basata sul framework CakePHP 3.x per su
   * #### Lezioni individuali
     * [Caratteristiche delle lezioni individuali.](Caratteristiche-delle-lezioni-individuali)
     * [Ciclo di vita di una lezione individuale.](Ciclo-di-vita-di-una-lezione-individuale)
-    * [Aggiunta di una lezione individuale](aggiunta-di-una-lezione-individuale)
-    * [Prenotazione di una lezione individuale](prenotazione-di-una-lezione-individuale)
-    * [Completamento di una lezione individuale](completamento-di-una-lezione-individuale)
-    * [Annullamento di una lezione individuale](annullamento-di-una-lezione-individuale)
-    * [Eliminazione di una lezione individuale](eliminazione-di-una-lezione-individuale)
     * **Tipi di lezione individuale.**
         * [Caratteristiche di un tipo di lezione individuale.](Caratteristiche-di-un-tipo-di-lezione-individuale)
         * [Attivazione e disattivazione di un tipo di lezione individuale.](Attivazione-e-disattivazione-di-un-tipo-di-lezione-individuale)
