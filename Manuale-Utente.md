@@ -60,6 +60,7 @@
     * ##### Gestione dei Registri delle Sessioni dei Corsi
       * [Creazione del Registro Presenze della Sessione di un Corso](Manuale-Utente-Creazione-Registro-Sessione-Corso)
       * [Aggiornamento del Registro Presenze della Sessione di un Corso](Manuale-Utente-Aggiornamento-Registro-Sessione-Corso)
+      * [Sincronizzazione del Registro di una Sessione di un Corso](Manuale-Utente-Sincronizzazione-Registro-Sessione-Corso)
 * ### Gestione Eventi
   * [Calendario di tutti gli Eventi](Manuale-Utente-Calendario-Eventi)
   * [Calendario delle Attività](Manuale-Utente-Calendario-Attivita)
